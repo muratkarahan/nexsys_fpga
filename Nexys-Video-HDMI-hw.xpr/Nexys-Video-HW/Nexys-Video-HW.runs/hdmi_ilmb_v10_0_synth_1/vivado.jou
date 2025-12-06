@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Jul 10 13:54:42 2024
+# Process ID: 12336
+# Current directory: D:/Nexys-Video-HW/proj/Nexys-Video-HW.runs/hdmi_ilmb_v10_0_synth_1
+# Command line: vivado.exe -log hdmi_ilmb_v10_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source hdmi_ilmb_v10_0.tcl
+# Log file: D:/Nexys-Video-HW/proj/Nexys-Video-HW.runs/hdmi_ilmb_v10_0_synth_1/hdmi_ilmb_v10_0.vds
+# Journal file: D:/Nexys-Video-HW/proj/Nexys-Video-HW.runs/hdmi_ilmb_v10_0_synth_1\vivado.jou
+# Running On        :bocos-ro
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19044
+# Processor Detail  :11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:8
+# CPU Logical cores :16
+# Host memory       :34065 MB
+# Swap memory       :13958 MB
+# Total Virtual     :48024 MB
+# Available Virtual :15464 MB
+#-----------------------------------------------------------
+source hdmi_ilmb_v10_0.tcl -notrace

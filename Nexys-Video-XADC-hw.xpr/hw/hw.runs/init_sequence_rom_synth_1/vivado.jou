@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Tue Aug 23 15:25:59 2022
+# Process ID: 15264
+# Current directory: E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/init_sequence_rom_synth_1
+# Command line: vivado.exe -log init_sequence_rom.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source init_sequence_rom.tcl
+# Log file: E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/init_sequence_rom_synth_1/init_sequence_rom.vds
+# Journal file: E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/init_sequence_rom_synth_1\vivado.jou
+# Running On: ASOPTEREAN, OS: Windows, CPU Frequency: 3492 MHz, CPU Physical cores: 6, Host memory: 34301 MB
+#-----------------------------------------------------------
+source init_sequence_rom.tcl -notrace

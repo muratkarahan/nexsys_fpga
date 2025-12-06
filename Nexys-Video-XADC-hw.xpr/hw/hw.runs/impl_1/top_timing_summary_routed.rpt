@@ -1,0 +1,1300 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Tue Aug 23 15:31:31 2022
+| Host         : ASOPTEREAN running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -report_unconstrained -file top_timing_summary_routed.rpt -pb top_timing_summary_routed.pb -rpx top_timing_summary_routed.rpx -warn_on_violation
+| Design       : top
+| Device       : 7a200t-sbg484
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity          Description                  Violations  
+---------  ----------------  ---------------------------  ----------  
+TIMING-17  Critical Warning  Non-clocked sequential cell  343         
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (343)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (749)
+5. checking no_input_delay (1)
+6. checking no_output_delay (6)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (343)
+--------------------------
+ There are 277 register/latch pins with no clock driven by root clock pin: CLK100MHZ (HIGH)
+
+ There are 66 register/latch pins with no clock driven by root clock pin: XADC/inst/DRDY (HIGH)
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (749)
+--------------------------------------------------
+ There are 749 pins that are not constrained for maximum delay. (HIGH)
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (1)
+------------------------------
+ There is 1 input port with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (6)
+-------------------------------
+ There are 6 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+        inf        0.000                      0                  755          inf        0.000                      0                  755           NA           NA                      NA                    NA  
+
+
+There are no user specified timing constraints.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay           755 Endpoints
+Min Delay           755 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.603ns  (logic 7.330ns (37.391%)  route 12.273ns (62.609%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.862    19.271    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y165        LUT4 (Prop_lut4_I1_O)        0.332    19.603 r  OLED/BCD/div[0]_i_1/O
+                         net (fo=1, routed)           0.000    19.603    OLED/BCD/p_0_in[0]
+    SLICE_X46Y165        FDRE                                         r  OLED/BCD/div_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[5]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.595ns  (logic 7.330ns (37.408%)  route 12.265ns (62.592%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.853    19.263    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y166        LUT4 (Prop_lut4_I1_O)        0.332    19.595 r  OLED/BCD/div[5]_i_1/O
+                         net (fo=1, routed)           0.000    19.595    OLED/BCD/p_0_in[5]
+    SLICE_X46Y166        FDRE                                         r  OLED/BCD/div_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[6]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.466ns  (logic 7.330ns (37.656%)  route 12.136ns (62.344%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.724    19.134    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y166        LUT4 (Prop_lut4_I1_O)        0.332    19.466 r  OLED/BCD/div[6]_i_1/O
+                         net (fo=1, routed)           0.000    19.466    OLED/BCD/p_0_in[6]
+    SLICE_X46Y166        FDRE                                         r  OLED/BCD/div_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[4]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.428ns  (logic 7.330ns (37.728%)  route 12.098ns (62.272%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.687    19.096    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y166        LUT4 (Prop_lut4_I1_O)        0.332    19.428 r  OLED/BCD/div[4]_i_1/O
+                         net (fo=1, routed)           0.000    19.428    OLED/BCD/p_0_in[4]
+    SLICE_X46Y166        FDRE                                         r  OLED/BCD/div_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[8]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.386ns  (logic 7.330ns (37.810%)  route 12.056ns (62.190%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.645    19.054    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X43Y167        LUT4 (Prop_lut4_I1_O)        0.332    19.386 r  OLED/BCD/div[8]_i_1/O
+                         net (fo=1, routed)           0.000    19.386    OLED/BCD/p_0_in[8]
+    SLICE_X43Y167        FDRE                                         r  OLED/BCD/div_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[3]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.296ns  (logic 7.330ns (37.986%)  route 11.966ns (62.014%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.555    18.964    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y166        LUT4 (Prop_lut4_I1_O)        0.332    19.296 r  OLED/BCD/div[3]_i_1/O
+                         net (fo=1, routed)           0.000    19.296    OLED/BCD/p_0_in[3]
+    SLICE_X46Y166        FDRE                                         r  OLED/BCD/div_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[11]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.274ns  (logic 7.330ns (38.031%)  route 11.944ns (61.969%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.532    18.942    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y168        LUT4 (Prop_lut4_I1_O)        0.332    19.274 r  OLED/BCD/div[11]_i_1/O
+                         net (fo=1, routed)           0.000    19.274    OLED/BCD/p_0_in[11]
+    SLICE_X46Y168        FDRE                                         r  OLED/BCD/div_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[12]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.266ns  (logic 7.330ns (38.047%)  route 11.936ns (61.953%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.524    18.934    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y168        LUT4 (Prop_lut4_I1_O)        0.332    19.266 r  OLED/BCD/div[12]_i_1/O
+                         net (fo=1, routed)           0.000    19.266    OLED/BCD/p_0_in[12]
+    SLICE_X46Y168        FDRE                                         r  OLED/BCD/div_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[15]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.222ns  (logic 7.330ns (38.133%)  route 11.892ns (61.867%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.480    18.890    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X45Y168        LUT4 (Prop_lut4_I1_O)        0.332    19.222 r  OLED/BCD/div[15]_i_1/O
+                         net (fo=1, routed)           0.000    19.222    OLED/BCD/p_0_in[15]
+    SLICE_X45Y168        FDRE                                         r  OLED/BCD/div_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/data_reg[4]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/div_reg[2]/D
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        19.219ns  (logic 7.330ns (38.138%)  route 11.889ns (61.862%))
+  Logic Levels:           28  (CARRY4=19 FDRE=1 LUT2=2 LUT3=3 LUT4=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y167        FDRE                         0.000     0.000 r  OLED/BCD/data_reg[4]/C
+    SLICE_X45Y167        FDRE (Prop_fdre_C_Q)         0.456     0.456 f  OLED/BCD/data_reg[4]/Q
+                         net (fo=68, routed)          2.919     3.375    OLED/OLED/mod_reg[0]_i_220[4]
+    SLICE_X42Y159        LUT3 (Prop_lut3_I0_O)        0.124     3.499 r  OLED/OLED/div[3]_i_40/O
+                         net (fo=6, routed)           1.796     5.295    OLED/BCD/div[3]_i_195_0[1]
+    SLICE_X52Y158        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     5.815 r  OLED/BCD/div_reg[3]_i_218/CO[3]
+                         net (fo=1, routed)           0.000     5.815    OLED/BCD/div_reg[3]_i_218_n_0
+    SLICE_X52Y159        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.932 r  OLED/BCD/div_reg[3]_i_197/CO[3]
+                         net (fo=1, routed)           0.000     5.932    OLED/BCD/div_reg[3]_i_197_n_0
+    SLICE_X52Y160        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.049 r  OLED/BCD/div_reg[3]_i_174/CO[3]
+                         net (fo=1, routed)           0.000     6.049    OLED/BCD/div_reg[3]_i_174_n_0
+    SLICE_X52Y161        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.166 r  OLED/BCD/div_reg[3]_i_150/CO[3]
+                         net (fo=1, routed)           0.000     6.166    OLED/BCD/div_reg[3]_i_150_n_0
+    SLICE_X52Y162        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.283 r  OLED/BCD/div_reg[3]_i_118/CO[3]
+                         net (fo=1, routed)           0.000     6.283    OLED/BCD/div_reg[3]_i_118_n_0
+    SLICE_X52Y163        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.400 r  OLED/BCD/div_reg[3]_i_97/CO[3]
+                         net (fo=1, routed)           0.000     6.400    OLED/BCD/div_reg[3]_i_97_n_0
+    SLICE_X52Y164        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.517 r  OLED/BCD/div_reg[7]_i_41/CO[3]
+                         net (fo=1, routed)           0.000     6.517    OLED/BCD/div_reg[7]_i_41_n_0
+    SLICE_X52Y165        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.254     6.771 f  OLED/BCD/div_reg[28]_i_54/CO[0]
+                         net (fo=39, routed)          1.016     7.787    OLED/BCD/div_reg[28]_i_54_n_3
+    SLICE_X54Y166        LUT3 (Prop_lut3_I2_O)        0.395     8.182 r  OLED/BCD/div[11]_i_32/O
+                         net (fo=2, routed)           0.872     9.054    OLED/BCD/div[11]_i_32_n_0
+    SLICE_X54Y166        LUT4 (Prop_lut4_I3_O)        0.332     9.386 r  OLED/BCD/div[11]_i_36/O
+                         net (fo=1, routed)           0.000     9.386    OLED/BCD/div[11]_i_36_n_0
+    SLICE_X54Y166        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     9.784 r  OLED/BCD/div_reg[11]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.784    OLED/BCD/div_reg[11]_i_14_n_0
+    SLICE_X54Y167        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.898 r  OLED/BCD/div_reg[15]_i_14/CO[3]
+                         net (fo=1, routed)           0.000     9.898    OLED/BCD/div_reg[15]_i_14_n_0
+    SLICE_X54Y168        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    10.121 r  OLED/BCD/div_reg[19]_i_14/O[0]
+                         net (fo=2, routed)           0.809    10.930    OLED/BCD/div_reg[19]_i_14_n_7
+    SLICE_X53Y168        LUT3 (Prop_lut3_I0_O)        0.327    11.257 r  OLED/BCD/div[15]_i_6/O
+                         net (fo=2, routed)           1.048    12.305    OLED/BCD/div[15]_i_6_n_0
+    SLICE_X53Y168        LUT4 (Prop_lut4_I3_O)        0.326    12.631 r  OLED/BCD/div[15]_i_10/O
+                         net (fo=1, routed)           0.000    12.631    OLED/BCD/div[15]_i_10_n_0
+    SLICE_X53Y168        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550    13.181 r  OLED/BCD/div_reg[15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.181    OLED/BCD/div_reg[15]_i_2_n_0
+    SLICE_X53Y169        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.295 r  OLED/BCD/div_reg[19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.295    OLED/BCD/div_reg[19]_i_2_n_0
+    SLICE_X53Y170        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.409 r  OLED/BCD/div_reg[23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.409    OLED/BCD/div_reg[23]_i_2_n_0
+    SLICE_X53Y171        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.523 r  OLED/BCD/div_reg[27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    13.523    OLED/BCD/div_reg[27]_i_2_n_0
+    SLICE_X53Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    13.745 r  OLED/BCD/div_reg[28]_i_3/O[0]
+                         net (fo=5, routed)           1.143    14.888    OLED/BCD/div_reg[28]_i_3_n_7
+    SLICE_X55Y171        LUT2 (Prop_lut2_I0_O)        0.299    15.187 r  OLED/BCD/div[28]_i_26/O
+                         net (fo=1, routed)           0.000    15.187    OLED/BCD/div[28]_i_26_n_0
+    SLICE_X55Y171        CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401    15.588 r  OLED/BCD/div_reg[28]_i_9/CO[3]
+                         net (fo=1, routed)           0.000    15.588    OLED/BCD/div_reg[28]_i_9_n_0
+    SLICE_X55Y172        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    15.810 r  OLED/BCD/div_reg[28]_i_5/O[0]
+                         net (fo=3, routed)           0.809    16.619    OLED/BCD/div_reg[28]_i_5_n_7
+    SLICE_X56Y172        LUT2 (Prop_lut2_I0_O)        0.299    16.918 r  OLED/BCD/div[28]_i_10/O
+                         net (fo=1, routed)           0.000    16.918    OLED/BCD/div[28]_i_10_n_0
+    SLICE_X56Y172        CARRY4 (Prop_carry4_S[1]_CO[1])
+                                                      0.492    17.410 r  OLED/BCD/div_reg[28]_i_4/CO[1]
+                         net (fo=29, routed)          1.478    18.887    OLED/BCD/div_reg[28]_i_4_n_2
+    SLICE_X46Y165        LUT4 (Prop_lut4_I1_O)        0.332    19.219 r  OLED/BCD/div[2]_i_1/O
+                         net (fo=1, routed)           0.000    19.219    OLED/BCD/p_0_in[2]
+    SLICE_X46Y165        FDRE                                         r  OLED/BCD/div_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 OLED/OLED/temp_delay_ms_reg[5]/C
+                            (rising edge-triggered cell FDSE)
+  Destination:            OLED/OLED/MS_DELAY/stop_time_reg[5]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.233ns  (logic 0.128ns (54.880%)  route 0.105ns (45.120%))
+  Logic Levels:           1  (FDSE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y149        FDSE                         0.000     0.000 r  OLED/OLED/temp_delay_ms_reg[5]/C
+    SLICE_X39Y149        FDSE (Prop_fdse_C_Q)         0.128     0.128 r  OLED/OLED/temp_delay_ms_reg[5]/Q
+                         net (fo=1, routed)           0.105     0.233    OLED/OLED/MS_DELAY/stop_time_reg[7]_0[5]
+    SLICE_X40Y150        FDRE                                         r  OLED/OLED/MS_DELAY/stop_time_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/OLED/temp_delay_ms_reg[2]/C
+                            (rising edge-triggered cell FDSE)
+  Destination:            OLED/OLED/MS_DELAY/stop_time_reg[2]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.242ns  (logic 0.141ns (58.152%)  route 0.101ns (41.848%))
+  Logic Levels:           1  (FDSE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y149        FDSE                         0.000     0.000 r  OLED/OLED/temp_delay_ms_reg[2]/C
+    SLICE_X39Y149        FDSE (Prop_fdse_C_Q)         0.141     0.141 r  OLED/OLED/temp_delay_ms_reg[2]/Q
+                         net (fo=1, routed)           0.101     0.242    OLED/OLED/MS_DELAY/stop_time_reg[7]_0[2]
+    SLICE_X41Y150        FDRE                                         r  OLED/OLED/MS_DELAY/stop_time_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/OLED/temp_delay_ms_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/OLED/MS_DELAY/stop_time_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.243ns  (logic 0.141ns (58.105%)  route 0.102ns (41.895%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y149        FDRE                         0.000     0.000 r  OLED/OLED/temp_delay_ms_reg[0]/C
+    SLICE_X39Y149        FDRE (Prop_fdre_C_Q)         0.141     0.141 r  OLED/OLED/temp_delay_ms_reg[0]/Q
+                         net (fo=1, routed)           0.102     0.243    OLED/OLED/MS_DELAY/stop_time_reg[7]_0[0]
+    SLICE_X41Y150        FDRE                                         r  OLED/OLED/MS_DELAY/stop_time_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/OLED/temp_delay_ms_reg[3]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/OLED/MS_DELAY/stop_time_reg[3]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.244ns  (logic 0.141ns (57.738%)  route 0.103ns (42.262%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y149        FDRE                         0.000     0.000 r  OLED/OLED/temp_delay_ms_reg[3]/C
+    SLICE_X39Y149        FDRE (Prop_fdre_C_Q)         0.141     0.141 r  OLED/OLED/temp_delay_ms_reg[3]/Q
+                         net (fo=1, routed)           0.103     0.244    OLED/OLED/MS_DELAY/stop_time_reg[7]_0[3]
+    SLICE_X40Y150        FDRE                                         r  OLED/OLED/MS_DELAY/stop_time_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/div_reg[10]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/data_reg[10]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.246ns  (logic 0.164ns (66.639%)  route 0.082ns (33.361%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X46Y167        FDRE                         0.000     0.000 r  OLED/BCD/div_reg[10]/C
+    SLICE_X46Y167        FDRE (Prop_fdre_C_Q)         0.164     0.164 r  OLED/BCD/div_reg[10]/Q
+                         net (fo=1, routed)           0.082     0.246    OLED/BCD/div_reg_n_0_[10]
+    SLICE_X47Y167        FDRE                                         r  OLED/BCD/data_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/div_reg[15]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/data_reg[15]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.253ns  (logic 0.141ns (55.730%)  route 0.112ns (44.270%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y168        FDRE                         0.000     0.000 r  OLED/BCD/div_reg[15]/C
+    SLICE_X45Y168        FDRE (Prop_fdre_C_Q)         0.141     0.141 r  OLED/BCD/div_reg[15]/Q
+                         net (fo=1, routed)           0.112     0.253    OLED/BCD/div_reg_n_0_[15]
+    SLICE_X45Y169        FDRE                                         r  OLED/BCD/data_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/dout_reg[18]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/dout_reg[10]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.254ns  (logic 0.141ns (55.511%)  route 0.113ns (44.489%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y155        FDRE                         0.000     0.000 r  OLED/BCD/dout_reg[18]/C
+    SLICE_X43Y155        FDRE (Prop_fdre_C_Q)         0.141     0.141 r  OLED/BCD/dout_reg[18]/Q
+                         net (fo=2, routed)           0.113     0.254    OLED/BCD/bcd_dout[18]
+    SLICE_X43Y155        FDRE                                         r  OLED/BCD/dout_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/mod_reg[1]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/dout_reg[25]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.257ns  (logic 0.141ns (54.812%)  route 0.116ns (45.188%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y161        FDRE                         0.000     0.000 r  OLED/BCD/mod_reg[1]/C
+    SLICE_X41Y161        FDRE (Prop_fdre_C_Q)         0.141     0.141 r  OLED/BCD/mod_reg[1]/Q
+                         net (fo=1, routed)           0.116     0.257    OLED/BCD/mod[1]
+    SLICE_X41Y159        FDRE                                         r  OLED/BCD/dout_reg[25]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/BCD/dout_reg[11]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/BCD/dout_reg[3]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.260ns  (logic 0.141ns (54.222%)  route 0.119ns (45.778%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y155        FDRE                         0.000     0.000 r  OLED/BCD/dout_reg[11]/C
+    SLICE_X43Y155        FDRE (Prop_fdre_C_Q)         0.141     0.141 r  OLED/BCD/dout_reg[11]/Q
+                         net (fo=2, routed)           0.119     0.260    OLED/BCD/bcd_dout[11]
+    SLICE_X43Y155        FDRE                                         r  OLED/BCD/dout_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 OLED/OLED/iop_res_val_reg/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            OLED/OLED/oled_res_reg/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.281ns  (logic 0.164ns (58.266%)  route 0.117ns (41.734%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y150        FDRE                         0.000     0.000 r  OLED/OLED/iop_res_val_reg/C
+    SLICE_X22Y150        FDRE (Prop_fdre_C_Q)         0.164     0.164 r  OLED/OLED/iop_res_val_reg/Q
+                         net (fo=1, routed)           0.117     0.281    OLED/OLED/iop_res_val
+    SLICE_X22Y148        FDRE                                         r  OLED/OLED/oled_res_reg/D
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+

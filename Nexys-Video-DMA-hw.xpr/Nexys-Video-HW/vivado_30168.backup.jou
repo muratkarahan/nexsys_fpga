@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Wed Jul 26 15:17:29 2023
+# Process ID: 30168
+# Current directory: C:/Users/dfazakas/AppData/Roaming/Xilinx/Vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent6780
+# Log file: C:/Users/dfazakas/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file: C:/Users/dfazakas/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On: DELL_Denis, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 14, Host memory: 34029 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Work/NVDMA/Nexys-Video-HW/proj/Nexys-Video-HW.xpr
+update_compile_order -fileset sources_1
+archive_project C:/Work/NVDMA/Nexys-Video-HW/Nexys-Video-DMA-hw.xpr.zip -temp_dir C:/Work/NVDMA/Nexys-Video-HW -force -include_local_ip_cache -include_config_settings

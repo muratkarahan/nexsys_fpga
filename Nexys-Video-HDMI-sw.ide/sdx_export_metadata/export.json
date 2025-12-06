@@ -1,0 +1,29 @@
+{
+  "version": "2024.1",
+  "applications": [],
+  "platforms": [
+    {
+      "name": "hdmi_wrapper"
+    }
+  ],
+  "systems": [
+    {
+      "name": "Nexys-Video-HDMI_system",
+      "platform": "D:/Nexys-Video-SW/ws/hdmi_wrapper/export/hdmi_wrapper/hdmi_wrapper.xpfm",
+      "sysConfig": "hdmi_wrapper",
+      "buildConfig": "Debug",
+      "applications": [
+        {
+          "name": "Nexys-Video-HDMI",
+          "platform": "D:/Nexys-Video-SW/ws/hdmi_wrapper/export/hdmi_wrapper/hdmi_wrapper.xpfm",
+          "platformPath": "D:\\Nexys-Video-SW\\ws\\hdmi_wrapper\\export\\hdmi_wrapper",
+          "sysConfig": "hdmi_wrapper",
+          "domain": "domain_microblaze_0",
+          "system": "Nexys-Video-HDMI_system"
+        }
+      ],
+      "platformPath": "D:\\Nexys-Video-SW\\ws\\hdmi_wrapper\\export\\hdmi_wrapper"
+    }
+  ],
+  "others": []
+}

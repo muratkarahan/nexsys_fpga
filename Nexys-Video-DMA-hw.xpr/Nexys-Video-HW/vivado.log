@@ -1,0 +1,277 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Jan 16 21:16:30 2025
+# Process ID: 27468
+# Current directory: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent26164 C:\FPGA_PROJS\NEXSYS\Nexys-Video-DMA-hw.xpr\Nexys-Video-HW\Nexys-Video-HW.xpr
+# Log file: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/vivado.log
+# Journal file: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW\vivado.jou
+# Running On        :murat
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16717 MB
+# Swap memory       :7737 MB
+# Total Virtual     :24454 MB
+# Available Virtual :8273 MB
+#-----------------------------------------------------------
+start_gui
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+open_project C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.ipdefs/repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_axi_intc_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_axi_intc_0/design_1_microblaze_0_axi_intc_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_axi_intc_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_axi_intc_0/design_1_microblaze_0_axi_intc_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_axi_intc_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_axi_intc_0/design_1_microblaze_0_axi_intc_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_axi_intc_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_axi_intc_0/design_1_microblaze_0_axi_intc_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_axi_intc_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_axi_intc_0/design_1_microblaze_0_axi_intc_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_v10_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_dlmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_ilmb_bram_if_cntlr_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_lmb_bram_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_lmb_bram_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_lmb_bram_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_lmb_bram_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_lmb_bram_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mig_7series_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mig_7series_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mig_7series_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mig_7series_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mig_7series_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mig_7series_0_0/design_1_mig_7series_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_clk_wiz_1_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_clk_wiz_1_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_clk_wiz_1_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_clk_wiz_1_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_clk_wiz_1_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_sim_netlist.vhdl'. Please regenerate to continue.
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_mig_7series_0_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_mig_7series_0_100M_0/design_1_rst_mig_7series_0_100M_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_mig_7series_0_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_mig_7series_0_100M_0/design_1_rst_mig_7series_0_100M_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_mig_7series_0_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_mig_7series_0_100M_0/design_1_rst_mig_7series_0_100M_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_mig_7series_0_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_mig_7series_0_100M_0/design_1_rst_mig_7series_0_100M_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_rst_mig_7series_0_100M_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_rst_mig_7series_0_100M_0/design_1_rst_mig_7series_0_100M_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_dma_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_dma_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_dma_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_dma_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_dma_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_gpio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_gpio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_gpio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_gpio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_gpio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_iic_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_iic_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_iic_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_iic_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_iic_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_2' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_2/design_1_xbar_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_2' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_2/design_1_xbar_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_2' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_2/design_1_xbar_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_2' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_2/design_1_xbar_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_2' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_2/design_1_xbar_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_uartlite_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_uartlite_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_uartlite_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_uartlite_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_axi_uartlite_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_d_axi_i2s_audio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_d_axi_i2s_audio_0_0/design_1_d_axi_i2s_audio_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_d_axi_i2s_audio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_d_axi_i2s_audio_0_0/design_1_d_axi_i2s_audio_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_d_axi_i2s_audio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_d_axi_i2s_audio_0_0/design_1_d_axi_i2s_audio_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_d_axi_i2s_audio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_d_axi_i2s_audio_0_0/design_1_d_axi_i2s_audio_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_d_axi_i2s_audio_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_d_axi_i2s_audio_0_0/design_1_d_axi_i2s_audio_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mdm_1_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mdm_1_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mdm_1_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mdm_1_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_mdm_1_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_microblaze_0_0' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_3' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_3/design_1_xbar_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_3' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_3/design_1_xbar_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_3' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_3/design_1_xbar_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_3' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_3/design_1_xbar_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'design_1_xbar_3' generated file not found 'c:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.gen/sources_1/bd/design_1/ip/design_1_xbar_3/design_1_xbar_3_sim_netlist.vhdl'. Please regenerate to continue.
+ERROR: [BD 41-69] Error sourcing TCL script: 
+    while executing
+"namespace eval ::xilinx.com_interface_acemm_1.0 { source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/acemm/busdef.tcl} }"
+ERROR: [BD 41-69] Error sourcing TCL script: 
+    while executing
+"source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/AXIMM/busdef.tcl} "
+    (in namespace eval "::xilinx.com_interface_aximm_1.0" script line 1)
+    invoked from within
+"namespace eval ::xilinx.com_interface_aximm_1.0 { source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/AXIMM/busdef.tcl} }"
+ERROR: [BD 41-69] Error sourcing TCL script: 
+    while executing
+"source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/clock_signal/busdef.tcl} "
+    (in namespace eval "::xilinx.com_signal_clock_1.0" script line 1)
+    invoked from within
+"namespace eval ::xilinx.com_signal_clock_1.0 { source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/clock_signal/busdef.tcl} }"
+ERROR: [BD 41-69] Error sourcing TCL script: 
+    while executing
+"source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/gt_outclk/busdef.tcl} "
+    (in namespace eval "::xilinx.com_signal_gt_outclk_1.0" script line 1)
+    invoked from within
+"namespace eval ::xilinx.com_signal_gt_outclk_1.0 { source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/gt_outclk/busdef.tcl} }"
+ERROR: [BD 41-69] Error sourcing TCL script: 
+    while executing
+"source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/gt_usrclk/busdef.tcl} "
+    (in namespace eval "::xilinx.com_signal_gt_usrclk_1.0" script line 1)
+    invoked from within
+"namespace eval ::xilinx.com_signal_gt_usrclk_1.0 { source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/gt_usrclk/busdef.tcl} }"
+ERROR: [BD 41-69] Error sourcing TCL script: 
+    while executing
+"source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/interrupt_signal/busdef.tcl} "
+    (in namespace eval "::xilinx.com_signal_interrupt_1.0" script line 1)
+    invoked from within
+"namespace eval ::xilinx.com_signal_interrupt_1.0 { source -notrace {C:/Xilinx/Vivado/2024.1/data/rsb/busdef/interrupt_signal/busdef.tcl} }"
+INFO: [Common 17-344] 'open_project' was cancelled
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jan 16 21:25:16 2025...
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ilmb_bram_if_cntlr_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ilmb_v10_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_lmb_bram_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_mdm_1_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_microblaze_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_microblaze_0_axi_intc_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_rst_mig_7series_0_100M_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_xbar_3
+[Thu Jan 16 21:23:36 2025] Launched design_1_mig_7series_0_0_synth_1, design_1_microblaze_0_axi_intc_0_synth_1, design_1_dlmb_v10_0_synth_1, design_1_ilmb_v10_0_synth_1, design_1_dlmb_bram_if_cntlr_0_synth_1, design_1_ilmb_bram_if_cntlr_0_synth_1, design_1_lmb_bram_0_synth_1, design_1_rst_clk_wiz_1_100M_0_synth_1, design_1_rst_mig_7series_0_100M_0_synth_1, design_1_axi_dma_0_0_synth_1, design_1_axi_gpio_0_0_synth_1, design_1_axi_iic_0_0_synth_1, design_1_axi_uartlite_0_0_synth_1, design_1_d_axi_i2s_audio_0_0_synth_1, design_1_mdm_1_0_synth_1, design_1_microblaze_0_0_synth_1, design_1_xbar_2_synth_1, design_1_xbar_3_synth_1, synth_1...
+Run output will be captured here:
+design_1_mig_7series_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_mig_7series_0_0_synth_1/runme.log
+design_1_microblaze_0_axi_intc_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_microblaze_0_axi_intc_0_synth_1/runme.log
+design_1_dlmb_v10_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_dlmb_v10_0_synth_1/runme.log
+design_1_ilmb_v10_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_ilmb_v10_0_synth_1/runme.log
+design_1_dlmb_bram_if_cntlr_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_dlmb_bram_if_cntlr_0_synth_1/runme.log
+design_1_ilmb_bram_if_cntlr_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_ilmb_bram_if_cntlr_0_synth_1/runme.log
+design_1_lmb_bram_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_lmb_bram_0_synth_1/runme.log
+design_1_rst_clk_wiz_1_100M_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_rst_clk_wiz_1_100M_0_synth_1/runme.log
+design_1_rst_mig_7series_0_100M_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_rst_mig_7series_0_100M_0_synth_1/runme.log
+design_1_axi_dma_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_dma_0_0_synth_1/runme.log
+design_1_axi_gpio_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_gpio_0_0_synth_1/runme.log
+design_1_axi_iic_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_iic_0_0_synth_1/runme.log
+design_1_axi_uartlite_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_uartlite_0_0_synth_1/runme.log
+design_1_d_axi_i2s_audio_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_d_axi_i2s_audio_0_0_synth_1/runme.log
+design_1_mdm_1_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_mdm_1_0_synth_1/runme.log
+design_1_microblaze_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_microblaze_0_0_synth_1/runme.log
+design_1_xbar_2_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_xbar_2_synth_1/runme.log
+design_1_xbar_3_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_xbar_3_synth_1/runme.log
+synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/synth_1/runme.log
+[Thu Jan 16 21:23:39 2025] Launched impl_1...
+Run output will be captured here: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:10 ; elapsed = 00:00:32 . Memory (MB): peak = 2831.086 ; gain = 19.414
+reset_run impl_1
+launch_runs impl_1 -jobs 6
+INFO: [IP_Flow 19-6930] IPCACHE: runCacheChecks() number of threads = 8
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_axi_dma_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_axi_gpio_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_axi_iic_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_axi_uartlite_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_d_axi_i2s_audio_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_dlmb_bram_if_cntlr_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_dlmb_v10_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_ilmb_bram_if_cntlr_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_ilmb_v10_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_lmb_bram_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_mdm_1_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_microblaze_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_microblaze_0_axi_intc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_rst_clk_wiz_1_100M_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_rst_mig_7series_0_100M_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_xbar_2
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_xbar_3
+INFO: [IP_Flow 19-8020] IPCACHE: runCacheChecks() calling threadPool finishWork()
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_axi_dma_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_axi_gpio_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ilmb_bram_if_cntlr_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_axi_iic_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_axi_uartlite_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_mdm_1_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_microblaze_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_microblaze_0_axi_intc_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_rst_clk_wiz_1_100M_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_rst_mig_7series_0_100M_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_xbar_2
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_d_axi_i2s_audio_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_dlmb_bram_if_cntlr_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_dlmb_v10_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_xbar_3
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ilmb_v10_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_lmb_bram_0
+[Thu Jan 16 21:25:27 2025] Launched design_1_mig_7series_0_0_synth_1, design_1_microblaze_0_axi_intc_0_synth_1, design_1_dlmb_v10_0_synth_1, design_1_ilmb_v10_0_synth_1, design_1_dlmb_bram_if_cntlr_0_synth_1, design_1_ilmb_bram_if_cntlr_0_synth_1, design_1_lmb_bram_0_synth_1, design_1_rst_clk_wiz_1_100M_0_synth_1, design_1_rst_mig_7series_0_100M_0_synth_1, design_1_axi_dma_0_0_synth_1, design_1_axi_gpio_0_0_synth_1, design_1_axi_iic_0_0_synth_1, design_1_axi_uartlite_0_0_synth_1, design_1_d_axi_i2s_audio_0_0_synth_1, design_1_mdm_1_0_synth_1, design_1_microblaze_0_0_synth_1, design_1_xbar_2_synth_1, design_1_xbar_3_synth_1, synth_1...
+Run output will be captured here:
+design_1_mig_7series_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_mig_7series_0_0_synth_1/runme.log
+design_1_microblaze_0_axi_intc_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_microblaze_0_axi_intc_0_synth_1/runme.log
+design_1_dlmb_v10_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_dlmb_v10_0_synth_1/runme.log
+design_1_ilmb_v10_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_ilmb_v10_0_synth_1/runme.log
+design_1_dlmb_bram_if_cntlr_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_dlmb_bram_if_cntlr_0_synth_1/runme.log
+design_1_ilmb_bram_if_cntlr_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_ilmb_bram_if_cntlr_0_synth_1/runme.log
+design_1_lmb_bram_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_lmb_bram_0_synth_1/runme.log
+design_1_rst_clk_wiz_1_100M_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_rst_clk_wiz_1_100M_0_synth_1/runme.log
+design_1_rst_mig_7series_0_100M_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_rst_mig_7series_0_100M_0_synth_1/runme.log
+design_1_axi_dma_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_dma_0_0_synth_1/runme.log
+design_1_axi_gpio_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_gpio_0_0_synth_1/runme.log
+design_1_axi_iic_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_iic_0_0_synth_1/runme.log
+design_1_axi_uartlite_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_axi_uartlite_0_0_synth_1/runme.log
+design_1_d_axi_i2s_audio_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_d_axi_i2s_audio_0_0_synth_1/runme.log
+design_1_mdm_1_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_mdm_1_0_synth_1/runme.log
+design_1_microblaze_0_0_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_microblaze_0_0_synth_1/runme.log
+design_1_xbar_2_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_xbar_2_synth_1/runme.log
+design_1_xbar_3_synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_xbar_3_synth_1/runme.log
+synth_1: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/synth_1/runme.log
+[Thu Jan 16 21:25:29 2025] Launched impl_1...
+Run output will be captured here: C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:12 ; elapsed = 00:00:24 . Memory (MB): peak = 2831.086 ; gain = 0.000
+reset_run design_1_mig_7series_0_0_synth_1
+WARNING: [Common 17-9] Error reading message records.
+WARNING: [Vivado 12-1017] Problems encountered:
+1. PID not specified
+
+reset_run design_1_axi_iic_0_0_synth_1
+reset_run design_1_axi_uartlite_0_0_synth_1
+reset_run design_1_d_axi_i2s_audio_0_0_synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_d_axi_i2s_audio_0_0_synth_1
+
+reset_run design_1_microblaze_0_0_synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/FPGA_PROJS/NEXSYS/Nexys-Video-DMA-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.runs/design_1_microblaze_0_0_synth_1
+
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jan 16 21:30:39 2025...

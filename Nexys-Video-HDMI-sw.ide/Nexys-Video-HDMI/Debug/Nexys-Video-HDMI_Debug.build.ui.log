@@ -1,0 +1,21 @@
+2024-07-10T13:23:22.342705500255-13:23:22 **** Incremental Build of configuration Debug for project Nexys-Video-HDMI ****
+000-make all 
+000-'Building file: D:/Nexys-Video-SW/src/Nexys-Video-HDMI/src/video_demo.c'
+000-'Invoking: MicroBlaze gcc compiler'
+000-mb-gcc -Wall -O0 -g3 -ID:/Nexys-Video-SW/src/Nexys-Video-HDMI/src -c -fmessage-length=0 -MT"src/video_demo.o" -ID:/Nexys-Video-SW/ws/hdmi_wrapper/export/hdmi_wrapper/sw/hdmi_wrapper/domain_microblaze_0/bspinclude/include -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mno-xl-soft-div -mcpu=v11.0 -mno-xl-soft-mul -mxl-multiply-high -mhard-float -mxl-float-convert -mxl-float-sqrt -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/video_demo.d" -MT"src/video_demo.o" -o "src/video_demo.o" "D:/Nexys-Video-SW/src/Nexys-Video-HDMI/src/video_demo.c"
+000-'Finished building: D:/Nexys-Video-SW/src/Nexys-Video-HDMI/src/video_demo.c'
+000-' '
+000-'Building target: Nexys-Video-HDMI.elf'
+000-'Invoking: MicroBlaze gcc linker'
+000-mb-gcc -Wl,-T -Wl,D:/Nexys-Video-SW/src/Nexys-Video-HDMI/src/lscript.ld -LD:/Nexys-Video-SW/ws/hdmi_wrapper/export/hdmi_wrapper/sw/hdmi_wrapper/domain_microblaze_0/bsplib/lib -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mno-xl-soft-div -mcpu=v11.0 -mno-xl-soft-mul -mxl-multiply-high -mhard-float -mxl-float-convert -mxl-float-sqrt -Wl,--no-relax -Wl,--gc-sections -o "Nexys-Video-HDMI.elf"  ./src/video_capture/video_capture.o  ./src/timer_ps/timer_ps.o  ./src/intc/intc.o  ./src/dynclk/dynclk.o  ./src/display_ctrl/display_ctrl.o  ./src/video_demo.o   -lm -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+000-'Finished building target: Nexys-Video-HDMI.elf'
+000-' '
+000-'Invoking: MicroBlaze Print Size'
+000-mb-size Nexys-Video-HDMI.elf  |tee "Nexys-Video-HDMI.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000-  99968	   1936	18796952	18898856	1205fa8	Nexys-Video-HDMI.elf
+000-'Finished building: Nexys-Video-HDMI.elf.size'
+000-' '
+00255-
+13:23:23 Build Finished (took 681ms)
+

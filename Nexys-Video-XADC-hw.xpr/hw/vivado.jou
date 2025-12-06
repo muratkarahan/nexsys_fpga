@@ -1,0 +1,40 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Tue Aug 23 15:23:14 2022
+# Process ID: 13344
+# Current directory: C:/Users/asoptere/AppData/Roaming/Xilinx/Vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent18372
+# Log file: C:/Users/asoptere/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file: C:/Users/asoptere/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On: ASOPTEREAN, OS: Windows, CPU Frequency: 3492 MHz, CPU Physical cores: 6, Host memory: 34301 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/UpgradeProjects/Nexys-Video/hw/proj/hw.xpr
+report_ip_status -name ip_status 
+update_compile_order -fileset sources_1
+upgrade_ip [get_ips  {charLib init_sequence_rom pixel_buffer}] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips {charLib init_sequence_rom pixel_buffer}] -no_script -sync -force -quiet
+convert_ips [get_files  {E:/UpgradeProjects/Nexys-Video/hw/src/ip/charLib/charLib.xci E:/UpgradeProjects/Nexys-Video/hw/src/ip/init_sequence_rom/init_sequence_rom.xci E:/UpgradeProjects/Nexys-Video/hw/src/ip/pixel_buffer/pixel_buffer.xci}]
+export_ip_user_files -of_objects  [get_files  {E:/UpgradeProjects/Nexys-Video/hw/src/ip/charLib/charLib.xci E:/UpgradeProjects/Nexys-Video/hw/src/ip/init_sequence_rom/init_sequence_rom.xci E:/UpgradeProjects/Nexys-Video/hw/src/ip/pixel_buffer/pixel_buffer.xci}] -sync -lib_map_path [list {modelsim=E:/UpgradeProjects/Nexys-Video/hw/proj/hw.cache/compile_simlib/modelsim} {questa=E:/UpgradeProjects/Nexys-Video/hw/proj/hw.cache/compile_simlib/questa} {riviera=E:/UpgradeProjects/Nexys-Video/hw/proj/hw.cache/compile_simlib/riviera} {activehdl=E:/UpgradeProjects/Nexys-Video/hw/proj/hw.cache/compile_simlib/activehdl}] -force -quiet
+set_property coreContainer.enable 1 [current_project]
+source E:/UpgradeProjects/Nexys-Video/hw/scripts/checkin.tcl
+close_project
+source E:/UpgradeProjects/Nexys-Video/hw/scripts/checkout.tcl
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/impl_1/top.bit} [get_hw_devices xc7a200t_0]
+current_hw_device [get_hw_devices xc7a200t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a200t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a200t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a200t_0]
+set_property PROGRAM.FILE {E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/impl_1/top.bit} [get_hw_devices xc7a200t_0]
+program_hw_devices [get_hw_devices xc7a200t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a200t_0] 0]
+archive_project E:/UpgradeProjects/Archives/Nexys-Video/XADC/2022.1/Nexys-Video-XADC-hw.xpr.zip -temp_dir C:/Users/asoptere/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-13344-ASOPTEREAN -force -include_local_ip_cache

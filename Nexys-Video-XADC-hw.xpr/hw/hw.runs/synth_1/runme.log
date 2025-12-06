@@ -1,0 +1,421 @@
+
+*** Running vivado
+    with args -log top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top.tcl
+
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source top.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1637.996 ; gain = 0.000
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'e:/UpgradeProjects/Nexys-Video/hw/repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.1/data/ip'.
+Command: synth_design -top top -part xc7a200tsbg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Device 21-403] Loading part xc7a200tsbg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9324
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1637.996 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:18]
+INFO: [Synth 8-6157] synthesizing module 'xadc_wiz_0' [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/xadc_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'xadc_wiz_0' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/xadc_wiz_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'eos_out' of module 'xadc_wiz_0' is unconnected for instance 'XADC' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+WARNING: [Synth 8-7071] port 'vccaux_alarm_out' of module 'xadc_wiz_0' is unconnected for instance 'XADC' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+WARNING: [Synth 8-7071] port 'user_temp_alarm_out' of module 'xadc_wiz_0' is unconnected for instance 'XADC' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+WARNING: [Synth 8-7071] port 'alarm_out' of module 'xadc_wiz_0' is unconnected for instance 'XADC' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+WARNING: [Synth 8-7071] port 'vp_in' of module 'xadc_wiz_0' is unconnected for instance 'XADC' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+WARNING: [Synth 8-7071] port 'vn_in' of module 'xadc_wiz_0' is unconnected for instance 'XADC' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+WARNING: [Synth 8-7023] instance 'XADC' of module 'xadc_wiz_0' has 24 connections declared, but only 18 given [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:38]
+INFO: [Synth 8-6157] synthesizing module 'OLED_master' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/OLED_master.v:19]
+INFO: [Synth 8-638] synthesizing module 'debouncer' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/debouncer.vhd:50]
+	Parameter DEBNC_CLOCKS bound to: 65536 - type: integer 
+	Parameter PORT_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'debouncer' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/debouncer.vhd:50]
+INFO: [Synth 8-6157] synthesizing module 'OLED_ctrl' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/OLED_ctrl.v:20]
+INFO: [Synth 8-6157] synthesizing module 'SpiCtrl' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/SpiCtrl.v:18]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/SpiCtrl.v:47]
+INFO: [Synth 8-6155] done synthesizing module 'SpiCtrl' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/SpiCtrl.v:18]
+INFO: [Synth 8-6157] synthesizing module 'delay_ms' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/delay_ms.v:19]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/delay_ms.v:36]
+INFO: [Synth 8-6155] done synthesizing module 'delay_ms' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/delay_ms.v:19]
+INFO: [Synth 8-6157] synthesizing module 'charLib' [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/charLib_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'charLib' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/charLib_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'pixel_buffer' [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/pixel_buffer_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'pixel_buffer' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/pixel_buffer_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'init_sequence_rom' [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/init_sequence_rom_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'init_sequence_rom' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/.Xil/Vivado-17808-ASOPTEREAN/realtime/init_sequence_rom_stub.v:5]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/OLED_ctrl.v:350]
+INFO: [Synth 8-6155] done synthesizing module 'OLED_ctrl' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/OLED_ctrl.v:20]
+INFO: [Synth 8-6157] synthesizing module 'bcd' [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/bcd.v:19]
+INFO: [Synth 8-6155] done synthesizing module 'bcd' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/bcd.v:19]
+INFO: [Synth 8-6155] done synthesizing module 'OLED_master' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/OLED_master.v:19]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:78]
+INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/top.v:18]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1728.797 ; gain = 90.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1746.699 ; gain = 108.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1746.699 ; gain = 108.703
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1746.699 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/src/ip/xadc_wiz_0/xadc_wiz_0/xadc_wiz_0_in_context.xdc] for cell 'XADC'
+Finished Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/src/ip/xadc_wiz_0/xadc_wiz_0/xadc_wiz_0_in_context.xdc] for cell 'XADC'
+Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/proj/hw.gen/sources_1/ip/pixel_buffer/pixel_buffer/pixel_buffer_in_context.xdc] for cell 'OLED/OLED/PIXEL_BUFFER'
+Finished Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/proj/hw.gen/sources_1/ip/pixel_buffer/pixel_buffer/pixel_buffer_in_context.xdc] for cell 'OLED/OLED/PIXEL_BUFFER'
+Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/proj/hw.gen/sources_1/ip/init_sequence_rom/init_sequence_rom/init_sequence_rom_in_context.xdc] for cell 'OLED/OLED/INIT_SEQ'
+Finished Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/proj/hw.gen/sources_1/ip/init_sequence_rom/init_sequence_rom/init_sequence_rom_in_context.xdc] for cell 'OLED/OLED/INIT_SEQ'
+Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/proj/hw.gen/sources_1/ip/charLib/charLib/charLib_in_context.xdc] for cell 'OLED/OLED/CHAR_LIB'
+Finished Parsing XDC File [e:/UpgradeProjects/Nexys-Video/hw/proj/hw.gen/sources_1/ip/charLib/charLib/charLib_in_context.xdc] for cell 'OLED/OLED/CHAR_LIB'
+Parsing XDC File [E:/UpgradeProjects/Nexys-Video/hw/src/constraints/NexysVideo_A.xdc]
+Finished Parsing XDC File [E:/UpgradeProjects/Nexys-Video/hw/src/constraints/NexysVideo_A.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/UpgradeProjects/Nexys-Video/hw/src/constraints/NexysVideo_A.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1861.984 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1861.984 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tsbg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for XADC. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for OLED/OLED/PIXEL_BUFFER. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for OLED/OLED/INIT_SEQ. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for OLED/OLED/CHAR_LIB. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SpiCtrl'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'delay_ms'
+WARNING: [Synth 8-3936] Found unconnected internal register 'temp_write_ascii_reg' and it is trimmed from '8' to '7' bits. [E:/UpgradeProjects/Nexys-Video/hw/src/hdl/OLED_ctrl.v:160]
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'bcd'
+INFO: [Synth 8-802] inferred FSM for state register 'xadc_addr_reg' in module 'top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                              000 |                              000
+                    Send |                              001 |                              001
+                  HoldCS |                              010 |                              010
+                    Hold |                              011 |                              011
+                  iSTATE |                              100 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SpiCtrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                             0001 |                               00
+                    Hold |                             0010 |                               01
+                    Done |                             0100 |                               10
+                  iSTATE |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'delay_ms'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                              000 |                              000
+                S_DIVIDE |                              001 |                              010
+               S_CONVERT |                              010 |                              100
+            S_NEXT_DIGIT |                              011 |                              011
+                  S_DONE |                              100 |                              001
+                  iSTATE |                              101 |                              111
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'bcd'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE0 |                               00 |                          0010000
+                 iSTATE1 |                               01 |                          0011000
+                 iSTATE2 |                               10 |                          0011001
+                  iSTATE |                               11 |                          0010001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'xadc_addr_reg' using encoding 'sequential' in module 'top'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 2     
+	               29 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 4     
+	               12 Bit    Registers := 2     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 8     
+	                7 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 25    
++---Muxes : 
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input   17 Bit        Muxes := 1     
+	   4 Input   16 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 6     
+	  15 Input    8 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 2     
+	   5 Input    8 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 1     
+	   4 Input    7 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 3     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 5     
+	   3 Input    4 Bit        Muxes := 1     
+	  18 Input    4 Bit        Muxes := 1     
+	  10 Input    4 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 4     
+	  18 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   6 Input    2 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 59    
+	   3 Input    1 Bit        Muxes := 1     
+	   5 Input    1 Bit        Muxes := 5     
+	   4 Input    1 Bit        Muxes := 2     
+	  18 Input    1 Bit        Muxes := 13    
+	  17 Input    1 Bit        Muxes := 6     
+	   6 Input    1 Bit        Muxes := 4     
+	  10 Input    1 Bit        Muxes := 8     
+	   9 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP data1, operation Mode is: A*(B:0x3e8).
+DSP Report: operator data1 is absorbed into DSP data1.
+WARNING: [Synth 8-7129] Port write_ascii_data[7] in module OLED_ctrl is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (OLED/OLED/MS_DELAY/FSM_onehot_state_reg[3]) is unused and will be removed from module top.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|bcd         | A*(B:0x3e8) | 16     | 10     | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[15]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[14]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[13]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[12]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[11]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[10]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[9]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[8]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[7]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[6]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[5]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[4]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[3]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[2]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[1]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin di_in[0]
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin dwe_in
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin vp_in
+CRITICAL WARNING: [Synth 8-4442] BlackBox module XADC has unconnected pin vn_in
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|bcd         | A*B         | 16     | 10     | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+------------------+----------+
+|      |BlackBox name     |Instances |
++------+------------------+----------+
+|1     |xadc_wiz_0        |         1|
+|2     |charLib           |         1|
+|3     |pixel_buffer      |         1|
+|4     |init_sequence_rom |         1|
++------+------------------+----------+
+
+Report Cell Usage: 
++------+------------------+------+
+|      |Cell              |Count |
++------+------------------+------+
+|1     |charLib           |     1|
+|2     |init_sequence_rom |     1|
+|3     |pixel_buffer      |     1|
+|4     |xadc_wiz          |     1|
+|5     |BUFG              |     1|
+|6     |CARRY4            |   151|
+|7     |DSP48E1           |     1|
+|8     |LUT1              |    21|
+|9     |LUT2              |   174|
+|10    |LUT3              |   219|
+|11    |LUT4              |   256|
+|12    |LUT5              |    64|
+|13    |LUT6              |   315|
+|14    |FDRE              |   329|
+|15    |FDSE              |     8|
+|16    |IBUF              |    10|
+|17    |OBUF              |     6|
++------+------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1861.984 ; gain = 223.988
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 19 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:35 ; elapsed = 00:00:45 . Memory (MB): peak = 1861.984 ; gain = 108.703
+Synthesis Optimization Complete : Time (s): cpu = 00:00:48 ; elapsed = 00:00:49 . Memory (MB): peak = 1861.984 ; gain = 223.988
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1861.984 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 152 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1861.984 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 3218f065
+INFO: [Common 17-83] Releasing license: Synthesis
+52 Infos, 11 Warnings, 19 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 1861.984 ; gain = 223.988
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint 'E:/UpgradeProjects/Nexys-Video/hw/proj/hw.runs/synth_1/top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_utilization_synth.rpt -pb top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Aug 23 15:28:47 2022...

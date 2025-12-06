@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sat Dec  7 14:18:08 2024
+# Process ID: 27552
+# Current directory: C:/FPGA_PROJS/NEXSYS/Nexys-Video-HDMI-hw.xpr/Nexys-Video-HW
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent5156 C:\FPGA_PROJS\NEXSYS\Nexys-Video-HDMI-hw.xpr\Nexys-Video-HW\Nexys-Video-HW.xpr
+# Log file: C:/FPGA_PROJS/NEXSYS/Nexys-Video-HDMI-hw.xpr/Nexys-Video-HW/vivado.log
+# Journal file: C:/FPGA_PROJS/NEXSYS/Nexys-Video-HDMI-hw.xpr/Nexys-Video-HW\vivado.jou
+# Running On        :murat
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :2496 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16717 MB
+# Swap memory       :17203 MB
+# Total Virtual     :33920 MB
+# Available Virtual :4166 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/FPGA_PROJS/NEXSYS/Nexys-Video-HDMI-hw.xpr/Nexys-Video-HW/Nexys-Video-HW.xpr
+update_compile_order -fileset sources_1
+reset_run hdmi_mig_7series_0_0_synth_1
+reset_run synth_1
+launch_runs impl_1 -jobs 6
+wait_on_run impl_1
+open_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+wait_on_run impl_1

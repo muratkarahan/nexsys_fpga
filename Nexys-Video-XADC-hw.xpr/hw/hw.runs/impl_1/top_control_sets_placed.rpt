@@ -1,0 +1,110 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Tue Aug 23 15:29:54 2022
+| Host         : ASOPTEREAN running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_control_sets_placed.rpt
+| Design       : top
+| Device       : xc7a200t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    32 |
+|    Minimum number of control sets                        |    32 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    95 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    32 |
+| >= 0 to < 4        |     5 |
+| >= 4 to < 6        |     6 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     5 |
+| >= 10 to < 12      |     2 |
+| >= 12 to < 14      |     2 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    10 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              33 |           20 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              38 |           11 |
+| Yes          | No                    | No                     |             205 |           62 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              61 |           19 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+----------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|     Clock Signal     |                 Enable Signal                |               Set/Reset Signal              | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------+----------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/oled_vdd_i_2_n_0                   | OLED/OLED/oled_vdd0                         |                1 |              1 |         1.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/oled_vbat_i_1_n_0                  | OLED/OLED/oled_vbat0                        |                1 |              1 |         1.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/oled_dc_i_1_n_0                    |                                             |                1 |              1 |         1.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/oled_res_i_1_n_0                   |                                             |                1 |              1 |         1.00 |
+| ~XADC/drdy_out_BUFG  |                                              |                                             |                1 |              2 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/startup_count[3]_i_1_n_0           |                                             |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/E[0]                               |                                             |                2 |              4 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/SPI_CTRL/shift_counter[3]_i_2_n_0  | OLED/OLED/SPI_CTRL/shift_counter[3]_i_1_n_0 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG |                                              | OLED/OLED/SPI_CTRL/counter[4]_i_1_n_0       |                2 |              5 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/after_state[5]_i_1_n_0             |                                             |                2 |              5 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/temp_page[1]_i_1_n_0               |                                             |                2 |              5 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/state_reg[2]_0[0]                  | OLED/write_base_addr[8]_i_1_n_0             |                2 |              6 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/MS_DELAY/stop_time_0               |                                             |                3 |              8 |         2.67 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/MS_DELAY/E[0]                      |                                             |                5 |              8 |         1.60 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/temp_delay_ms[7]_i_2_n_0           | OLED/OLED/oled_vbat0                        |                1 |              8 |         8.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/temp_spi_data[7]_i_2_n_0           | OLED/OLED/temp_spi_data0                    |                3 |              8 |         2.67 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/SPI_CTRL/shift_register[7]_i_1_n_0 |                                             |                1 |              8 |         8.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/BCD/byte_count[1]_i_2_n_0               |                                             |                2 |             10 |         5.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/temp_index[6]_i_1_n_0              |                                             |                5 |             10 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/MS_DELAY/ms_counter__0             | OLED/OLED/MS_DELAY/ms_counter               |                3 |             12 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/temp_write_ascii[6]_i_1_n_0        |                                             |                3 |             13 |         4.33 |
+|  CLK100MHZ_IBUF_BUFG | OLED/OLED/iop_data[7]_i_1_n_0                |                                             |                4 |             15 |         3.75 |
+|  CLK100MHZ_IBUF_BUFG |                                              | OLED/GET_RST/sig_cntrs_ary[0][0]_i_1_n_0    |                4 |             16 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | OLED/BCD/dout[27]_i_1_n_0                    |                                             |                7 |             16 |         2.29 |
+| ~XADC/drdy_out_BUFG  | oled_din1[15]_i_1_n_0                        |                                             |                3 |             16 |         5.33 |
+| ~XADC/drdy_out_BUFG  | oled_din3[15]_i_1_n_0                        |                                             |                4 |             16 |         4.00 |
+| ~XADC/drdy_out_BUFG  | oled_din0[15]_i_1_n_0                        |                                             |                2 |             16 |         8.00 |
+| ~XADC/drdy_out_BUFG  | oled_din2[15]_i_1_n_0                        |                                             |                2 |             16 |         8.00 |
+|  CLK100MHZ_IBUF_BUFG |                                              | OLED/OLED/MS_DELAY/clk_counter              |                5 |             17 |         3.40 |
+|  CLK100MHZ_IBUF_BUFG | OLED/BCD/byte_count[1]_i_2_n_0               | OLED/BCD/byte_count[1]_i_1_n_0              |                7 |             21 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG |                                              |                                             |               19 |             31 |         1.63 |
+|  CLK100MHZ_IBUF_BUFG | OLED/BCD/div                                 |                                             |               12 |             33 |         2.75 |
++----------------------+----------------------------------------------+---------------------------------------------+------------------+----------------+--------------+
+
+
